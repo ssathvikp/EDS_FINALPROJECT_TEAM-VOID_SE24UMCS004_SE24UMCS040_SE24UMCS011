@@ -3,7 +3,6 @@
 **CS5113 Final Project · Mahindra University · Team VOID** (SE24UMCS004 · SE24UMCS040 · SE24UMCS011)
 
 📄 **Report:** [`report/Mapping_Misinformation_in_India_CS5113_Paper.pdf`](report/Mapping_Misinformation_in_India_CS5113_Paper.pdf) (10 pages, LaTeX source in [`report/latex/`](report/latex/))
-🎥 **Demonstration video:** _link to be added_
 
 ---
 
@@ -255,12 +254,6 @@ Fact-check counts measure what fact-checkers chose to check, not what people saw
 correction handles this for the AI share). The gold set is English only and was AI-pre-labelled before team review.
 Two large fact-checkers (BOOM, DFRAC) could not be scraped. 2026 is a partial year. A rerun of the LR model in
 notebooks 06–09 gave macro-F1 0.541/0.607 instead of 0.550/0.614, most likely because of a library update in Colab.
-
----
-
-## 6. Project demonstration video
-
-🎥 _Link to be added._ (The video will walk through the problem, dataset, methodology, results and the live search demo.)
 
 ---
 
