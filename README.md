@@ -2,7 +2,7 @@
 
 **CS5113 Final Project · Mahindra University · Team VOID** (SE24UMCS004 · SE24UMCS040 · SE24UMCS011)
 
-📄 **Report:** [`report/Mapping_Misinformation_in_India_CS5113_Paper.pdf`](report/Mapping_Misinformation_in_India_CS5113_Paper.pdf) (10 pages, LaTeX source in [`report/latex/`](report/latex/))
+📄 **Report:** [`report/Mapping_Misinformation_in_India_CS5113_Paper.pdf`](report/Mapping_Misinformation_in_India_CS5113_Paper.pdf) (10 pages; LaTeX source in [`report/LaTeX_source.zip`](report/LaTeX_source.zip))
 🎥 **Demonstration video:** _link to be added_
 
 ---
@@ -43,32 +43,17 @@ answer three questions:
 ## 2. Repository structure
 
 ```
-├── README.md                     this file
-├── requirements.txt              libraries (Colab already has most of them)
-├── notebooks/                    the 12 notebooks we ran in Google Colab, with their outputs
-│   ├── 01_scrape.ipynb             data collection (WordPress REST API)
-│   ├── 02_clean_label.ipynb        cleaning, weak labels, gold set, label-quality checks
-│   ├── 03_analysis.ipynb           EDA, trends, interrupted time series, topic × manipulation
-│   ├── 04_models.ipynb             classifiers, baselines, ablations, error analysis
-│   ├── 05_demo.ipynb               claim retrieval benchmark, recycled claims, search demo
-│   ├── 06_significance.ipynb       paired significance tests between models
-│   ├── 07_temporal.ipynb           train on the past, test on 2024–2026
-│   ├── 08_cross_source.ipynb       leave one fact-checker out
-│   ├── 09_ai_triage.ipynb          ranking AI-generated claims (AP, ROC-AUC, top-k)
-│   ├── 10_corrected_prevalence.ipynb  AI share corrected for rule errors with the gold set
-│   ├── 11_its_placebo.ipynb        falsification tests for the ChatGPT break
-│   ├── 12_ai_profile.ipynb         AI fakes by language, format, topic, platform
-│   └── 13_new_findings_extension.ipynb  extension written after the report (not yet run; see §7)
-├── src/                          plain-Python export of every notebook (for reading and diffing)
-├── data/
-│   ├── README.md                 dataset documentation: sources, collection, cleaning, fields, availability
-│   └── gold_set.csv              the 400-item human-checked test set (IDs, URLs, labels)
-├── results/                      every table and summary produced by notebooks 01–05 (CSV/JSON)
-│   └── robustness/               results of notebooks 06–12
-├── figures/
-│   ├── notebook_figures/         figures saved by the notebooks
-│   └── paper_figures/            figures as drawn for the report
-└── report/                       final report (PDF) and its LaTeX source
+├── README.md          this file
+├── requirements.txt   libraries (Colab already has most of them)
+├── notebooks/         all notebooks, run in Google Colab, with their outputs
+│     01_scrape · 02_clean_label · 03_analysis · 04_models · 05_demo        main pipeline
+│     06_significance · 07_temporal · 08_cross_source · 09_ai_triage ·
+│     10_corrected_prevalence · 11_its_placebo · 12_ai_profile             robustness checks
+│     13_new_findings_extension                                             extension, not yet run (§7)
+├── data/              dataset documentation (README.md) and the 400-item gold set (gold_set.csv)
+├── results/           every table and summary the notebooks produced (CSV/JSON)
+├── figures/           every figure (PNG), from the notebooks and from the report
+└── report/            final report (PDF) and its LaTeX source (zip)
 ```
 
 ---
@@ -110,7 +95,7 @@ Full documentation: **[`data/README.md`](data/README.md)**.
 | 03 | EDA; yearly AI share with Wilson CIs; Kendall trend test; per-fact-checker Fisher tests; segmented logistic regression at ChatGPT's release (robust HC1 errors) with a break-date search; topic × manipulation χ² and residuals; 2024 election window | `ai_share_by_year_ci.csv`, `analysis_summary.json`, figures 1–8, 11 |
 | 04 | Majority and keyword-rule baselines; TF-IDF + logistic regression; word+char TF-IDF + linear SVM; fine-tuned MuRIL; C tuned on a validation split; tested on the gold set; ablations (input field, features, training size, languages); error analysis | `table2_main_results.csv`, `table3_ablations.csv`, `train_vs_val.csv`, `errors_*.csv`, figures 9–10 |
 | 05 | Claim retrieval: char TF-IDF vs multilingual MiniLM embeddings (recall@k, MRR); recycled-claim detection with a hand check; `search()` demo | `table4_retrieval.csv`, `table5_recycling.csv`, figure 12, demo |
-| 06–12 | Robustness: paired significance tests; temporal and cross-fact-checker generalisation; AI-claim ranking; gold-set-corrected AI prevalence; placebo and leave-one-out tests for the break; AI-fake profile | `results/robustness/` |
+| 06–12 | Robustness: paired significance tests; temporal and cross-fact-checker generalisation; AI-claim ranking; gold-set-corrected AI prevalence; placebo and leave-one-out tests for the break; AI-fake profile | `results/robustness_results_06_12.json` |
 
 ### How to run
 
@@ -153,7 +138,7 @@ directly with `numpy`/`scipy`.
 | 2025 | 3,625 | 532 | **14.68%** (13.56–15.87) |
 | 2026 (to 19 Nov) | 2,235 | 322 | **14.41%** (13.01–15.92) |
 
-<p align="center"><img src="figures/notebook_figures/fig11_chatgpt_break.png" width="48%"> <img src="figures/paper_figures/fig_ext_its.png" width="42%"></p>
+<p align="center"><img src="figures/fig11_chatgpt_break.png" width="48%"> <img src="figures/fig_ext_its.png" width="42%"></p>
 
 * **Trend:** Kendall τ = 0.71 (p < 10⁻²⁴). Up to 2022, 0.10% (0.06–0.17%); in 2024–2026, 11.46% (10.82–12.14%).
 * **Break at ChatGPT's release (segmented logistic regression):** pre-release trend odds ratio 1.07 per year (p = 0.82,
@@ -178,7 +163,7 @@ directly with `numpy`/`scipy`.
 
 (% of each year's fact-checks; full table in `results/manipulation_by_year_pct.csv`.)
 
-<p align="center"><img src="figures/notebook_figures/fig6_topic_x_manipulation.png" width="45%"> <img src="figures/paper_figures/fig_ext_profile.png" width="52%"></p>
+<p align="center"><img src="figures/fig6_topic_x_manipulation.png" width="45%"> <img src="figures/fig_ext_profile.png" width="52%"></p>
 
 * **Out-of-context media dominates** and is still growing. AI content rises as **edited** content falls (12.8% → 8.1%),
   consistent with generation replacing part of manual editing.
@@ -203,7 +188,7 @@ directly with `numpy`/`scipy`.
 | Word+char TF-IDF + linear SVM | 0.553 | 0.521 | **0.640** | 0.610 |
 | MuRIL (fine-tuned transformer) | 0.393 | 0.294 | 0.613 | 0.588 |
 
-<p align="center"><img src="figures/notebook_figures/fig10_confusion_manipulation.png" width="46%"> <img src="figures/notebook_figures/fig9_learning_curve.png" width="44%"></p>
+<p align="center"><img src="figures/fig10_confusion_manipulation.png" width="46%"> <img src="figures/fig9_learning_curve.png" width="44%"></p>
 
 * **Comparison with baselines:** learned models **triple** the keyword rules for manipulation type (+0.357 macro-F1,
   paired bootstrap CI 0.29–0.42, McNemar p < 10⁻³⁰). For topic the claim usually names the subject, so the gain over
@@ -229,7 +214,7 @@ directly with `numpy`/`scipy`.
 | Character TF-IDF | **0.529** | **0.749** | **0.795** | **0.629** |
 | Multilingual MiniLM embeddings | 0.346 | 0.545 | 0.612 | 0.440 |
 
-<p align="center"><img src="figures/notebook_figures/DEMO_screenshot.png" width="80%"></p>
+<p align="center"><img src="figures/DEMO_screenshot.png" width="80%"></p>
 
 The demo (`search()` in notebook 05) takes any claim, in English or Hindi, and returns the most similar earlier
 fact-checks with date, site and link. Above, an English query about a "remove reservation" video returns the Hindi
