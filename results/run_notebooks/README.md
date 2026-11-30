@@ -26,4 +26,3 @@ Files marked **FINAL** are the runs that produced the numbers in the report; the
 | [`10_corrected_prevalence_FINAL.ipynb`](10_corrected_prevalence_FINAL.ipynb) | 24 Nov | **final** (same as `notebooks/`) |
 | [`11_its_placebo_FINAL.ipynb`](11_its_placebo_FINAL.ipynb) | 24 Nov | **final** (same as `notebooks/`) |
 | [`12_ai_profile_FINAL.ipynb`](12_ai_profile_FINAL.ipynb) | 24 Nov | **final** (same as `notebooks/`) |
-| [`13_new_findings_preliminary_run.ipynb`](13_new_findings_preliminary_run.ipynb) | 25 Nov | preliminary: first stage only, before the extension was finished; not in the report |

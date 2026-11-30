@@ -8,9 +8,6 @@ seaborn>=0.12
 requests>=2.31          # 01_scrape: WordPress REST API
 beautifulsoup4>=4.12    # 01_scrape: HTML to text
 openpyxl>=3.1           # 02_clean_label: annotation sheets (.xlsx)
-torch>=2.1              # 04_models (MuRIL), 05_demo (embeddings), 13 (open LLMs)
-transformers>=4.43      # 04_models: google/muril-base-cased; 13: Qwen2.5 / Phi-3.5
+torch>=2.1              # 04_models (MuRIL), 05_demo (embeddings)
+transformers>=4.43      # 04_models: google/muril-base-cased
 sentence-transformers>=2.7   # 05_demo: paraphrase-multilingual-MiniLM-L12-v2
-# 13_new_findings_extension only (GPU):
-bitsandbytes>=0.43
-accelerate>=0.30
