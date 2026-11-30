@@ -4,6 +4,10 @@
 
 📄 **Report:** [`report/Mapping_Misinformation_in_India_CS5113_Paper.pdf`](report/Mapping_Misinformation_in_India_CS5113_Paper.pdf) (10 pages, LaTeX source in [`report/latex/`](report/latex/))
 
+🎥 **Demo video:** [youtu.be/6s8b9YUbCyo](https://youtu.be/6s8b9YUbCyo) (walkthrough of the project, results and live demo)
+
+[![Demo video](https://img.youtube.com/vi/6s8b9YUbCyo/hqdefault.jpg)](https://youtu.be/6s8b9YUbCyo)
+
 ---
 
 ## 1. Project overview
