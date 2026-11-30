@@ -1,0 +1,51 @@
+{
+ "thresholds": [
+  {
+   "threshold": 0.8,
+   "similar_pairs": 17449,
+   "resurfaced_factchecks": 3530,
+   "resurfaced_pct": 14.01,
+   "median_gap_months": 10.0,
+   "cross_site_pct": 34.2,
+   "cross_language_pct": 8.9
+  },
+  {
+   "threshold": 0.85,
+   "similar_pairs": 4487,
+   "resurfaced_factchecks": 1244,
+   "resurfaced_pct": 4.94,
+   "median_gap_months": 11.1,
+   "cross_site_pct": 31.1,
+   "cross_language_pct": 6.0
+  },
+  {
+   "threshold": 0.9,
+   "similar_pairs": 970,
+   "resurfaced_factchecks": 272,
+   "resurfaced_pct": 1.08,
+   "median_gap_months": 10.6,
+   "cross_site_pct": 30.4,
+   "cross_language_pct": 4.8
+  }
+ ],
+ "main_threshold": 0.85,
+ "min_gap_days": 30,
+ "resurfaced_pct_by_manipulation": {
+  "out_of_context": 7.5,
+  "edited": 4.0,
+  "ai_generated": 3.8,
+  "other": 3.5,
+  "fabricated": 3.1,
+  "satire": 1.7
+ },
+ "resurfaced_pct_by_topic": {
+  "disaster_accident": 9.5,
+  "communal": 6.9,
+  "international": 5.4,
+  "scam_finance": 4.9,
+  "politics": 4.3,
+  "other": 3.2,
+  "entertainment_sports": 2.4,
+  "health": 2.2
+ }
+}
