@@ -64,7 +64,8 @@ answer three questions:
 │   ├── README.md                 dataset documentation: sources, collection, cleaning, fields, availability
 │   └── gold_set.csv              the 400-item human-checked test set (IDs, URLs, labels)
 ├── results/                      every table and summary produced by notebooks 01–05 (CSV/JSON)
-│   └── robustness/               results of notebooks 06–12
+│   ├── robustness/               results of notebooks 06–12
+│   └── run_notebooks/            every notebook run we did, with outputs (final and earlier runs)
 ├── figures/
 │   ├── notebook_figures/         figures saved by the notebooks
 │   └── paper_figures/            figures as drawn for the report
