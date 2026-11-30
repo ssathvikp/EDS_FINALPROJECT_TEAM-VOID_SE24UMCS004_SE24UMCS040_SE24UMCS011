@@ -1,0 +1,4 @@
+threshold,similar_pairs,resurfaced_factchecks,resurfaced_pct,median_gap_months,cross_site_pct,cross_language_pct
+0.8,17449,3530,14.01,10.0,34.2,8.9
+0.85,4487,1244,4.94,11.1,31.1,6.0
+0.9,970,272,1.08,10.6,30.4,4.8

@@ -1,0 +1,15 @@
+{
+ "n_queries": 1000,
+ "tfidf_char": {
+  "recall@1": 0.529,
+  "recall@5": 0.749,
+  "recall@10": 0.795,
+  "MRR": 0.6285
+ },
+ "multilingual_embeddings": {
+  "recall@1": 0.346,
+  "recall@5": 0.545,
+  "recall@10": 0.612,
+  "MRR": 0.4401
+ }
+}

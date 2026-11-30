@@ -1,0 +1,139 @@
+{
+ "n_factchecks": 25198,
+ "date_range": [
+  "2016-04-10",
+  "2026-11-19"
+ ],
+ "manipulation_share_overall": {
+  "ai_generated": 0.0431,
+  "edited": 0.1069,
+  "fabricated": 0.0195,
+  "out_of_context": 0.3485,
+  "satire": 0.0144,
+  "other": 0.4677
+ },
+ "ai_trend": {
+  "kendall_tau": 0.707,
+  "kendall_p": 1.586015447117902e-25,
+  "slope_pct_points_per_year": 1.635,
+  "before_period": "2016\u20132022",
+  "ai_share_up_to_2022_pct": 0.1,
+  "ai_share_2024plus_pct": 11.46,
+  "chi2": 1567.45,
+  "chi2_p": 0.0
+ },
+ "topic_share_overall": {
+  "other": 0.2262,
+  "communal": 0.2157,
+  "politics": 0.2048,
+  "international": 0.1435,
+  "health": 0.0791,
+  "disaster_accident": 0.0721,
+  "entertainment_sports": 0.0303,
+  "scam_finance": 0.0282
+ },
+ "topic_x_manipulation": {
+  "chi2": 2011.4,
+  "dof": 35,
+  "p": 0.0,
+  "cramers_v": 0.126
+ },
+ "election_2024": {
+  "politics_share_in_window_pct": 46.7,
+  "politics_share_outside_pct": 15.7,
+  "chi2": 445.56,
+  "p": 6.663254745507127e-99,
+  "ai_share_in_window_pct": 5.5,
+  "ai_share_outside_pct": 8.1
+ },
+ "media_share": {
+  "video": 0.5377,
+  "image": 0.2168,
+  "other": 0.136,
+  "text": 0.1088,
+  "audio": 0.0007
+ },
+ "platform_mention_pct": {
+  "on_threads": 0.2,
+  "on_telegram": 0.4,
+  "on_instagram": 12.3,
+  "on_whatsapp": 18.0,
+  "on_youtube": 30.2,
+  "on_facebook": 35.9,
+  "on_x_twitter": 61.0
+ },
+ "top_tags": {
+  "pakistan": 344,
+  "bjp": 294,
+  "coronavirus": 228,
+  "rahul gandhi": 227,
+  "congress": 222,
+  "covid-19": 207,
+  "israel": 204,
+  "bangladesh": 192,
+  "ai": 188,
+  "pm modi": 153,
+  "iran": 151,
+  "muslim": 146,
+  "china": 141,
+  "hindu": 139,
+  "operation sindoor": 137,
+  "delhi": 136,
+  "west bengal": 131,
+  "protest": 124,
+  "viral video": 120,
+  "narendra modi": 117,
+  "uttar pradesh": 110,
+  "kerala": 110,
+  "indian army": 106,
+  "us": 104,
+  "muslims": 103
+ },
+ "ai_by_source": [
+  {
+   "source": "alt_news",
+   "n_up_to_2022": 7672,
+   "ai_pct_up_to_2022": 0.1,
+   "n_2024plus": 2224,
+   "ai_pct_2024plus": 4.5,
+   "fisher_p": 1.29e-55
+  },
+  {
+   "source": "fact_crescendo",
+   "n_up_to_2022": 1086,
+   "ai_pct_up_to_2022": 0.0,
+   "n_2024plus": 2197,
+   "ai_pct_2024plus": 3.41,
+   "fisher_p": 7.03e-14
+  },
+  {
+   "source": "factly",
+   "n_up_to_2022": 3530,
+   "ai_pct_up_to_2022": 0.08,
+   "n_2024plus": 2471,
+   "ai_pct_2024plus": 11.82,
+   "fisher_p": 6.71e-112
+  },
+  {
+   "source": "newschecker",
+   "n_up_to_2022": 1167,
+   "ai_pct_up_to_2022": 0.17,
+   "n_2024plus": 2051,
+   "ai_pct_2024plus": 27.21,
+   "fisher_p": 2.94e-119
+  }
+ ],
+ "ai_share_2019_2022_pct_2019plus": 0.07,
+ "ai_share_2024plus_pct_2019plus": 11.46,
+ "ai_share_2024plus_precision_adjusted_pct": 8.34,
+ "chatgpt_break": {
+  "break_month_tested": "2022-12",
+  "best_fit_break_month": "2025-06",
+  "odds_ratio_trend_before_per_year": 1.071,
+  "p_trend_before": 0.8243705317203592,
+  "odds_ratio_jump": 18.52,
+  "p_jump": 6.935527322041923e-05,
+  "odds_ratio_trend_change_per_year": 1.84,
+  "p_trend_change": 0.05432716943231213
+ }
+}

@@ -1,0 +1,5 @@
+task,model,C,train_macro_f1,val_macro_f1,gap
+manipulation,tfidf_lr,2.0,0.8384,0.3935,0.4449
+manipulation,tfidf_wordchar_svm,0.1,0.8394,0.4075,0.4319
+topic,tfidf_lr,8.0,0.9918,0.7596,0.2323
+topic,tfidf_wordchar_svm,0.5,0.991,0.7991,0.1919
