@@ -57,8 +57,7 @@ answer three questions:
 │   ├── 09_ai_triage.ipynb          ranking AI-generated claims (AP, ROC-AUC, top-k)
 │   ├── 10_corrected_prevalence.ipynb  AI share corrected for rule errors with the gold set
 │   ├── 11_its_placebo.ipynb        falsification tests for the ChatGPT break
-│   ├── 12_ai_profile.ipynb         AI fakes by language, format, topic, platform
-│   └── 13_new_findings_extension.ipynb  extension written after the report (not yet run; see §7)
+│   └── 12_ai_profile.ipynb         AI fakes by language, format, topic, platform
 ├── src/                          plain-Python export of every notebook (for reading and diffing)
 ├── data/
 │   ├── README.md                 dataset documentation: sources, collection, cleaning, fields, availability
@@ -115,7 +114,7 @@ Full documentation: **[`data/README.md`](data/README.md)**.
 
 ### How to run
 
-1. Copy the `notebooks/` folder to Google Drive and create a Drive folder **`misinfo_project`** (notebooks 06–13 find
+1. Copy the `notebooks/` folder to Google Drive and create a Drive folder **`misinfo_project`** (notebooks 06–12 find
    it automatically, even when it is shared with you, once it is added to *My Drive* as a shortcut).
 2. Open each notebook in **Google Colab** and choose **Runtime → Run all**, in order **01 → 05**. Each one mounts
    Google Drive and reads the previous notebook's outputs from `misinfo_project/`.
@@ -262,19 +261,6 @@ notebooks 06–09 gave macro-F1 0.541/0.607 instead of 0.550/0.614, most likely 
 ## 6. Project demonstration video
 
 🎥 _Link to be added._ (The video will walk through the problem, dataset, methodology, results and the live search demo.)
-
----
-
-## 7. Extension in progress (not part of the report)
-
-[`notebooks/13_new_findings_extension.ipynb`](notebooks/13_new_findings_extension.ipynb) was written after the report
-was finalised and **has not been run yet**, so none of its results are claimed here. It adds:
-
-* **The liar's dividend:** how often fact-checkers had to defend **genuine** media falsely dismissed as "AI".
-* **Duplicated effort:** how often several organisations debunk the same claim, and who is first.
-* **How fakes are proven:** evidence types, AI detectors, watermarks and verdict certainty for AI vs other fakes.
-* **Automatic validation** with open language models running in Colab (Qwen2.5-7B, Phi-3.5-mini), first tested
-  against the 400-item gold set.
 
 ---
 
