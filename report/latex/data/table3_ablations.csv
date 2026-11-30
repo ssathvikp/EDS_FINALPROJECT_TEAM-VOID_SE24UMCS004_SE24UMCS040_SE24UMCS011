@@ -1,0 +1,25 @@
+ablation,setting,task,accuracy,macro_f1,weighted_f1
+input field,claim_text,manipulation,0.5425,0.5153,0.5457
+input field,title,manipulation,0.6925,0.7158,0.7117
+input field,claim_body,manipulation,0.635,0.6504,0.6499
+input field,claim_text,topic,0.645,0.6227,0.6562
+input field,title,topic,0.6125,0.5746,0.6217
+input field,claim_body,topic,0.6675,0.6508,0.6796
+features,tfidf_lr,manipulation,0.5425,0.5153,0.5457
+features,tfidf_char_lr,manipulation,0.53,0.5012,0.5347
+features,tfidf_wordchar_svm,manipulation,0.5125,0.4802,0.5148
+features,tfidf_lr,topic,0.645,0.6227,0.6562
+features,tfidf_char_lr,topic,0.6225,0.5875,0.6332
+features,tfidf_wordchar_svm,topic,0.64,0.6098,0.6494
+train size,10% (2232),manipulation,0.42,0.2946,0.3706
+train size,25% (5579),manipulation,0.4525,0.3445,0.415
+train size,50% (11158),manipulation,0.4925,0.4177,0.4729
+train size,100% (22317),manipulation,0.5425,0.5153,0.5457
+train size,10% (2232),topic,0.585,0.5221,0.5929
+train size,25% (5579),topic,0.615,0.5679,0.6249
+train size,50% (11158),topic,0.625,0.5993,0.6361
+train size,100% (22317),topic,0.645,0.6227,0.6562
+languages,English sites only,manipulation,0.505,0.4696,0.5065
+languages,English + Hindi sites,manipulation,0.5125,0.4802,0.5148
+languages,English sites only,topic,0.64,0.6139,0.6502
+languages,English + Hindi sites,topic,0.64,0.6098,0.6494
